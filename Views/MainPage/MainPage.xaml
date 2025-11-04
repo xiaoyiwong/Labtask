@@ -1,0 +1,165 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp1.MainPage"
+             BackgroundColor="White">
+
+    <Grid>
+ 
+        <Image Source="darkness.jpg"
+               Aspect="AspectFill"          
+               Grid.RowSpan="5" />
+
+        <Grid RowSpacing="20" Padding="20" >
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <Label Text="Wong Xiao Yi BCS23020029"
+               Grid.Row="0"
+               HorizontalOptions="Center"
+               FontSize="Medium"
+               TextColor="White" />
+
+            <Image Source="oryx.jpg" 
+               Grid.Row="1"
+               Aspect="AspectFill"
+               HeightRequest="250"
+               WidthRequest="400"
+               HorizontalOptions="Center"
+               VerticalOptions="Center" />
+
+            <Frame Grid.Row="2"
+               BackgroundColor="LightCyan"
+               CornerRadius="15"
+               Padding="20"
+               Margin="0, -40, 0, 0"
+               HasShadow="True"
+               HorizontalOptions="Center"
+               WidthRequest="400">
+
+                <Grid RowSpacing="4">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+
+                    <Grid Grid.Row="0" ColumnSpacing="10">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+
+                        <StackLayout Grid.Column="0" Spacing="2">
+                            <Label Text="Oryx"
+                       FontAttributes="Bold"
+                       FontSize="18"
+                       TextColor="#4B4B4B" />
+                            <Label Text="The Taken King"
+                       FontSize="14"
+                       TextColor="#7A7A7A" />
+                        </StackLayout>
+
+                        <StackLayout Grid.Column="1"
+                         Orientation="Horizontal"
+                         HorizontalOptions="End"
+                         VerticalOptions="Center"
+                         Spacing="6">
+                            <Image Source="clock.png"
+                         WidthRequest="16"
+                         HeightRequest="16"
+                         VerticalOptions="Center" />
+                            <Label Text="Billions of Years old"
+                         FontSize="12"
+                         TextColor="#7A7A7A"
+                         VerticalOptions="Center" />
+                            <Image Source="symbolmale.png"
+                         WidthRequest="16"
+                         HeightRequest="16"
+                         VerticalOptions="Center" />
+                        </StackLayout>
+                    </Grid>
+
+                    <StackLayout Grid.Row="1"
+                     Orientation="Horizontal"
+                     Spacing="5"
+                     Margin="0,4,0,0">
+                        <Image Source="location.png"
+                     WidthRequest="16"
+                     HeightRequest="16"
+                     VerticalOptions="Center" />
+                        <Label Text="Fundament, Beyond Our Solar System"
+                     FontSize="12"
+                     TextColor="#A2A2A2"
+                     LineBreakMode="TailTruncation"
+                     MaxLines="2"
+                     VerticalOptions="Center" />
+                    </StackLayout>
+                </Grid>
+            </Frame>
+
+            <Grid Grid.Row="3" RowSpacing="12" Margin="0,20,0,10">
+
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <Frame Grid.Row="0"
+                       x:Name="TriviaFrame"
+                       BackgroundColor="#33101030"
+                       BorderColor="#3FFFE2"
+                       CornerRadius="20"
+                       Padding="18"
+                       HasShadow="True"
+                       Margin="0,0,0,10"
+                       HeightRequest="180" 
+                       HorizontalOptions="Center"
+                       WidthRequest="400">
+
+                    <Grid RowDefinitions="Auto,*">
+                        <Label Text="Taken Knowledge"
+                               FontSize="18"
+                               FontAttributes="Bold"
+                               TextColor="#3FFFE2"
+                               HorizontalOptions="Center"
+                               Margin="0,0,0,8" />
+
+                        <ScrollView Grid.Row="1">
+                            <Label x:Name="TriviaText"
+                                   Text="Oryx, The Taken King, mastered the power of the Deep to command armies across dimensions."
+                                   FontSize="14"
+                                   TextColor="#E0E0E0"
+                                   HorizontalTextAlignment="Center"
+                                   LineBreakMode="WordWrap"
+                                   Opacity="0.9"
+                                   Margin="5,0" />
+                        </ScrollView>
+                    </Grid>
+                </Frame>
+
+                <Button Grid.Row="1"
+                        x:Name="RevealButton"
+                        Text="Reveal More Secrets"
+                        Clicked="OnShowTriviaClicked"
+                        BackgroundColor="#3FFFE2"
+                        TextColor="#0A0A1A"
+                        FontAttributes="Bold"
+                        CornerRadius="25"
+                        HeightRequest="45"
+                        WidthRequest="220"
+                        HorizontalOptions="Center"
+                        VerticalOptions="End"
+                        Margin="0,0,0,10">
+                    <Button.Shadow>
+                        <Shadow Brush="#3FFFE2" Radius="20" />
+                    </Button.Shadow>
+                </Button>
+            </Grid>
+        </Grid>
+    </Grid>
+</ContentPage>
